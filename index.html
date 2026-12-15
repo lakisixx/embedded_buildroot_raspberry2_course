@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EE/CS 4820 — Embedded Linux Systems &amp; Device Drivers</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="course-badge">EE/CS 4820 • Lecture &amp; Lab</div>
+        <h2 class="sidebar-title">Embedded Linux &amp; Device Drivers</h2>
+        <p class="sidebar-sub">Buildroot 2026.08 • RPi 2 B v1.1 • Linux 6.x</p>
+        <div class="progress-box">
+          <div class="progress-meta">
+            <span id="progress-label">0 / 20 Modules</span>
+            <span id="progress-pct">0%</span>
+          </div>
+          <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+        </div>
+      </div>
+
+      <div class="sidebar-search">
+        <input id="search-input" type="search" placeholder="Search topics, errors, GPIO 512, VMnet0..." aria-label="Search course">
+      </div>
+
+      <nav class="nav-list" id="nav-list" aria-label="Course Modules"></nav>
+
+      <div class="sidebar-footer">
+        <button class="btn btn-sm" id="theme-btn" type="button" style="flex:1;justify-content:center;">Dark Mode</button>
+        <button class="btn btn-sm" onclick="window.print()" type="button">Print / PDF</button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="menu-toggle" id="menu-btn" type="button">☰ Syllabus</button>
+          <div class="crumb" id="crumb">Course Syllabus</div>
+        </div>
+        <div class="topbar-actions" style="display:flex;gap:8px;align-items:center;">
+          <a class="btn btn-sm" href="Stepper_System_Presentation.pdf" target="_blank" style="text-decoration:none;">Presentation PDF</a>
+          <button class="btn btn-sm" id="study-all-btn" type="button">Full Course Scroll</button>
+        </div>
+      </header>
+
+      <div class="content-wrap">
+        <div id="search-results"></div>
+        <div id="course-view"></div>
+      </div>
+    </main>
+  </div>
+
+  <script defer src="assets/diagrams.js"></script>
+  <script defer src="assets/simulators.js"></script>
+  <script defer src="modules/part1-foundations.js"></script>
+  <script defer src="modules/part2-boot-hw.js"></script>
+  <script defer src="modules/part3-driver.js"></script>
+  <script defer src="modules/part4-network-ref.js"></script>
+  <script defer src="modules/part5-advanced.js"></script>
+  <script defer src="modules/part6-systems.js"></script>
+  <script defer src="assets/app.js"></script>
+</body>
+</html>

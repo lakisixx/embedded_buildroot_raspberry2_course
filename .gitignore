@@ -1,0 +1,31 @@
+# OS & File Manager
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs, Temp & Python
+*.log
+*.tmp
+__pycache__/
+*.py[cod]
+
+# Reference PDFs (large / third-party textbooks & source chat export)
+materials/*.pdf
+
+# Kernel module & cross-compile build artifacts (if driver sources are added)
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.cmd
+Module.symvers
+modules.order
+.tmp_versions/
